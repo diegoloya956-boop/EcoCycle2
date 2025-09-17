@@ -1,0 +1,24 @@
+Metadata-Version: 2.4
+Name: ecocycle
+Version: 0.1.0
+Summary: Tiny R&D tool to estimate trip energy, mpg(e), and CO₂ with regen.
+Author: Diego Loya
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy>=1.24
+Dynamic: license-file
+
+# EcoCycle
+Tiny R&D tool to estimate **trip energy, mpg(e), and CO₂** with a simple drive cycle and **regen**.
+
+## Quick start (in Codespaces)
+```bash
+pip install -e .
+pytest
+ecocycle quick --mass-kg 85 --CdA-m2 0.25 --c-rr 0.006 --eta-drive 0.9 --eta-regen 0.6 --max-regen-kW 1.5 --kind ev
+
+### 3) `src/ecocycle/__init__.py`
+```python
+__all__ = ["physics", "cycles"]
+

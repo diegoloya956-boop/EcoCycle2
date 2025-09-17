@@ -1,0 +1,18 @@
+[project]
+name = "ecocycle"
+version = "0.1.0"
+description = "Tiny R&D tool to estimate trip energy, mpg(e), and CO₂ with regen."
+authors = [{ name = "Diego Loya" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+ecocycle = "ecocycle.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+addopts = "-q"
